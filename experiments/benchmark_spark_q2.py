@@ -81,7 +81,7 @@ def run_benchmark(args):
                 f"spark.executor.instances={args.num_executors}"
             ])
 
-        log_path = results_path.parent(f"spark_run_{run}.log")
+        log_path = results_path.parent / f"spark_run_{run}.log"
 
         print(f"\nExecution {run}/{args.runs}")
         print(f"Input:  {args.input}")
