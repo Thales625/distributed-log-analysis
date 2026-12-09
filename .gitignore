@@ -1,2 +1,17 @@
 data/*
 !data/README.md
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# results and temp files
+outputs/
+*.log
