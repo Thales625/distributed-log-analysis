@@ -1,0 +1,16 @@
+framework,base,nos,maps_alvo,execucao,map_tasks,tempo_job_s,tempo_total_s
+hadoop,logs_10m,3,1,1,1,48.342,51.922
+hadoop,logs_10m,3,1,2,1,48.607,52.071
+hadoop,logs_10m,3,1,3,1,51.399,54.693
+hadoop,logs_10m,3,2,1,2,39.311,42.599
+hadoop,logs_10m,3,2,2,2,39.209,42.782
+hadoop,logs_10m,3,2,3,2,39.198,42.690
+hadoop,logs_10m,3,3,1,4,49.920,54.824
+hadoop,logs_10m,3,3,2,3,36.930,40.110
+hadoop,logs_10m,3,3,3,4,48.288,51.535
+hadoop,logs_10m,3,4,1,5,50.522,53.914
+hadoop,logs_10m,3,4,2,5,43.612,47.280
+hadoop,logs_10m,3,4,3,5,47.477,50.653
+hadoop,logs_10m,3,8,1,9,59.905,63.497
+hadoop,logs_10m,3,8,2,11,91.525,94.828
+hadoop,logs_10m,3,8,3,9,55.546,58.916
