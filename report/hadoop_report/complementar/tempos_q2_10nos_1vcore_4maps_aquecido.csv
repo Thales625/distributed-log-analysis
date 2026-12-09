@@ -1,0 +1,4 @@
+framework,base,nos,config,execucao,map_tasks,killed,tempo_job_s,tempo_total_s
+hadoop,logs_10m,10vc2,4,1,5,1,33.565,37.205
+hadoop,logs_10m,10vc2,4,2,5,1,34.914,38.719
+hadoop,logs_10m,10vc2,4,3,5,1,34.700,38.342

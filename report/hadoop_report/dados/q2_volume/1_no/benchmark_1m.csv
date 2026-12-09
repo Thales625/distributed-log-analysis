@@ -1,0 +1,4 @@
+framework,input,run,shuffle_partitions,executor_cores,num_executors,elapsed_seconds,output
+Hadoop,hdfs:///dados/logs/logs_1m.csv,1,1,,,35.197,/saida/medicao/logs_1m
+Hadoop,hdfs:///dados/logs/logs_1m.csv,2,1,,,35.901,/saida/medicao/logs_1m
+Hadoop,hdfs:///dados/logs/logs_1m.csv,3,1,,,35.885,/saida/medicao/logs_1m

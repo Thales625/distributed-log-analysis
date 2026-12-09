@@ -1,0 +1,10 @@
+framework,base,nos,config,execucao,map_tasks,killed,tempo_job_s,tempo_total_s
+hadoop,logs_10k,10,padrao,1,1,0,39.913,43.733
+hadoop,logs_10k,10,padrao,2,1,0,32.960,36.840
+hadoop,logs_10k,10,padrao,3,1,0,32.637,36.313
+hadoop,logs_1m,10,padrao,1,1,0,34.338,38.056
+hadoop,logs_1m,10,padrao,2,1,0,33.469,37.518
+hadoop,logs_1m,10,padrao,3,1,0,32.868,36.461
+hadoop,logs_10m,10,padrao,1,5,1,34.033,37.626
+hadoop,logs_10m,10,padrao,2,5,1,35.063,38.750
+hadoop,logs_10m,10,padrao,3,5,1,34.835,38.767

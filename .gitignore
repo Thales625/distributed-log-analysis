@@ -19,3 +19,6 @@ outputs/
 
 # benchmarks
 !experiments/results/
+
+# hadoop (compilado localmente)
+hadoop/build/

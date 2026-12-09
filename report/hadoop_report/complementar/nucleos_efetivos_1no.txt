@@ -1,0 +1,6 @@
+# Teste de nucleos efetivos (master, sessao de 1 no)
+# cpu.max = 100000 100000 (cota de 1 nucleo); nproc = 8
+1 processos: 0.56 s
+2 processos: 1.16 s
+4 processos: 2.90 s
+8 processos: 8.75 s

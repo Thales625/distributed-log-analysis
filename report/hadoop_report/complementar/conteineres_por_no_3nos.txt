@@ -1,0 +1,23 @@
+# Conteineres iniciados por no em cada job (logs dos NodeManagers), sessao de 3 nos, logs_10m.
+# Inclui ApplicationMaster (1), tentativas map e reducer (1). Apps 13-33 na ordem do exp3.sh e spec.sh.
+app 13 (1 map, exec1, 48.342 s): master=2 worker-2=1
+app 14 (1 map, exec2, 48.607 s): master=1 worker-1=2
+app 15 (1 map, exec3, 51.399 s): worker-1=3
+app 16 (2 maps, exec1, 39.311 s): master=2 worker-2=2
+app 17 (2 maps, exec2, 39.209 s): master=2 worker-1=1 worker-2=1
+app 18 (2 maps, exec3, 39.198 s): master=1 worker-1=2 worker-2=1
+app 19 (3 maps, exec1, 49.920 s): master=3 worker-1=3
+app 20 (3 maps, exec2, 36.930 s): master=2 worker-1=2 worker-2=1
+app 21 (3 maps, exec3, 48.288 s): master=3 worker-2=3
+app 22 (4 maps, exec1, 50.522 s): master=4 worker-1=1 worker-2=2
+app 23 (4 maps, exec2, 43.612 s): master=2 worker-1=2 worker-2=3
+app 24 (4 maps, exec3, 47.477 s): master=4 worker-1=2 worker-2=1
+app 25 (8 maps, exec1, 59.905 s): master=3 worker-1=4 worker-2=4
+app 26 (8 maps, exec2, 91.525 s): master=6 worker-1=7
+app 27 (8 maps, exec3, 55.546 s): master=5 worker-1=3 worker-2=3
+app 28 (3 maps sem especulacao, exec1, 48.315 s): master=2 worker-1=3
+app 29 (3 maps sem especulacao, exec2, 46.284 s): master=1 worker-1=2 worker-2=2
+app 30 (3 maps sem especulacao, exec3, 36.688 s): master=2 worker-1=1 worker-2=2
+app 31 (4 maps sem especulacao, exec1, 47.621 s): master=1 worker-1=3 worker-2=2
+app 32 (4 maps sem especulacao, exec2, 41.604 s): master=3 worker-1=2 worker-2=1
+app 33 (4 maps sem especulacao, exec3, 40.505 s): master=3 worker-1=1 worker-2=2
