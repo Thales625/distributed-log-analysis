@@ -59,27 +59,27 @@ def run_benchmark(args):
             "spark-submit",
             "--master", "yarn",
             "--deploy-mode", "client",
-            "--conf",
-            f"spark.sql.shuffle.partitions={args.shuffle_partitions}",
-            "--conf",
-            f"spark.default.parallelism={args.shuffle_partitions}",
-            script_path,
-            "--worker",
-            "--input", args.input,
-            "--worker-output", output_path
+            "--conf", f"spark.sql.shuffle.partitions={args.shuffle_partitions}",
+            "--conf", f"spark.default.parallelism={args.shuffle_partitions}",
+            "--conf", "spark.dynamicAllocation.enabled=false",
         ]
 
         if args.executor_cores is not None:
             command.extend([
-                "--conf",
-                f"spark.executor.cores={args.executor_cores}"
+                "--conf", f"spark.executor.cores={args.executor_cores}"
             ])
 
         if args.num_executors is not None:
             command.extend([
-                "--conf",
-                f"spark.executor.instances={args.num_executors}"
+                "--conf", f"spark.executor.instances={args.num_executors}"
             ])
+
+        command.extend([
+            script_path,
+            "--worker",
+            "--input", args.input,
+            "--worker-output", output_path
+        ])
 
         log_path = results_path.parent / f"spark_run_{run}.log"
 
