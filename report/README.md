@@ -39,6 +39,10 @@ No Hadoop, foi utilizada a configuração de execução definida para o benchmar
 | Hadoop | 1 milhão | 35,19 | 35,90 | 35,88 | **35,88** |
 | Hadoop | 10 milhões | 96,39 | 95,28 | 95,64 | **95,64** |
 
+### Comparação Visual
+
+![Comparação de desempenho entre Hadoop e Spark](plots/comparacao_frameworks.png)
+
 ### Observações
 
 - Para os volumes de 10 mil e 1 milhão de registros, o Hadoop apresentou menores tempos medianos.
