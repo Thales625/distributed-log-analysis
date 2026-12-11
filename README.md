@@ -69,6 +69,7 @@ Os resultados dos benchmarks, incluindo a comparação entre os frameworks e os 
 ## Autores
 
 Thales Rodrigues & João Pedro Valente
+
 Projeto desenvolvido em dupla na disciplina de Introdução ao Processamento Paralelo e Distribuído (IPPD) — UFPel.
 
 ## Preparação do ambiente experimental
